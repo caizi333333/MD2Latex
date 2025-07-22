@@ -1,6 +1,6 @@
 # MD2LaTeX
 
-一个简单易用的Markdown转LaTeX转换工具。
+Markdown到LaTeX的转换工具，支持数学公式修复
 
 ## 功能特点
 
