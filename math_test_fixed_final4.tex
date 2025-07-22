@@ -1,0 +1,88 @@
+\documentclass_{article}
+\usepackage_{graphicx}
+\usepackage_{hyperref}
+\usepackage_{amsmath}
+\usepackage_{amssymb}
+\usepackage_{mathtools}
+\usepackage_{CJKutf8}
+\begin_{document}
+\begin_{CJK}{UTF8}{gbsn}
+
+\section_{数学公式测试文档}
+\subsection_{行内数学公式}
+这是一个简单的行内公式 $E = mc^2$，还有一个带有下标的公式 $x_{i = y i^2}$。
+
+这是一个包含特殊符号的行内公式 $\alpha + \beta = \gamma$，以及一个分数 $\frac_{a+b}{c+d}$。
+
+\subsection_{行间数学公式}
+下面是一个简单的行间公式：
+
+$$
+\int_{a}^{b} f(x) \, dx = F(b) - F(a)
+$$
+
+这是一个矩阵：
+
+$$
+\begin_{pmatrix}
+ a & b \\
+ c & d
+\end_{pmatrix}
+$$
+
+\subsection_{复杂数学公式}
+\subsubsection_{求和公式}
+$$
+\sum_{i=1}^{n} i = \frac_{n(n+1)}{2}
+$$
+
+\subsubsection_{带有文本的公式}
+$$
+f(x) = \begin_{cases}
+1, & \text_{如果 } x > 0 \\
+0, & \text_{如果 } x = 0 \\
+-1, & \text_{如果 } x < 0
+\end_{cases}
+$$
+
+\subsubsection_{多行公式}
+$$
+\begin_{align}
+a &= b + c \\
+&= d + e + f \\
+&= g + h
+\end_{align}
+$$
+
+\subsubsection_{带有括号的公式}
+$$
+\left( \sum_{i=1}^{n} \frac_{1}{i} \right) \approx \ln(n) + \gamma
+$$
+
+\subsubsection_{嵌套结构}
+$$
+\mathbb_{E}\left[ \frac_{1}{n} \sum_{i=1}^{n} Xi \right] = \mu
+$$
+
+\subsection_{特殊情况}
+\subsubsection_{带有下划线的公式}
+$$
+L_{BC} = \frac_{1}{N} \sum_{i=1}^{N} \left[\eta_{pred,i}\right]
+$$
+
+\subsubsection_{带有多重上下标的公式}
+$$
+\sum_{i=1}^{n} \sum_{j=1}^{m} a_{i,j} = \sum_{j=1}^{m} \sum_{i=1}^{n} a{i,j}
+$$
+
+\subsubsection_{带有特殊函数的公式}
+$$
+\lim_{x \to 0} \frac_{\sin x}{x} = 1
+$$
+
+$$
+\int_{0}^{\infty} e^{-x^2} \, dx = \frac{\sqrt_{\pi}}{2}
+$$
+
+\end_{CJK}
+\end_{document}
