@@ -1,0 +1,32 @@
+include LICENSE
+include README.md
+include README_EN.md
+include README_GITHUB.md
+include CHANGELOG.md
+include CONTRIBUTING.md
+include CODE_OF_CONDUCT.md
+include SECURITY.md
+include OVERLEAF_GUIDE.md
+include overleaf_math_guide.md
+include requirements.txt
+include example.md
+
+# 包含安装脚本
+include install.sh
+include install.bat
+
+# 包含测试文件
+recursive-include tests *.py
+
+# 包含文档文件
+recursive-include docs *.md *.rst *.txt
+
+# 排除不需要的文件
+exclude .gitignore
+exclude .dockerignore
+exclude Dockerfile
+exclude docker-compose.yml
+exclude pytest.ini
+
+# 排除GitHub相关文件
+prune .github

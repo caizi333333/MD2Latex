@@ -1,4 +1,7 @@
-# 目前没有额外的依赖包要求
-# 未来可能会添加的依赖
-# mistune>=2.0.0
-# pylatex>=1.4.0
+# MD2LaTeX 依赖包
+# 基本功能无需额外依赖，仅使用Python标准库
+
+# 可选依赖（用于扩展功能）
+# mistune>=2.0.0  # 更强大的Markdown解析器
+# pylatex>=1.4.0  # LaTeX文档生成库
+# tkinter  # GUI界面（通常随Python安装）
