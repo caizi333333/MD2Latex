@@ -55,6 +55,26 @@ class TestMD2LaTeX(unittest.TestCase):
         expected = "\\includegraphics{image.png}"
         self.assertEqual(self.converter.convert(md).strip(), expected)
 
+    def test_unordered_list(self):
+        md = "* 列表项1\n* 列表项2"
+        expected = "\\begin{itemize}\n  \\item 列表项1\n  \\item 列表项2\n\\end{itemize}"
+        self.assertEqual(self.converter.convert(md).strip(), expected)
+
+    def test_ordered_list(self):
+        md = "1. 有序列表项1\n2. 有序列表项2"
+        expected = "\\begin{enumerate}\n  \\item 有序列表项1\n  \\item 有序列表项2\n\\end{enumerate}"
+        self.assertEqual(self.converter.convert(md).strip(), expected)
+
+    def test_math_with_underscore(self):
+        md = "数学公式 $a_1 + b_2$ 和代码 `a_b`"
+        expected = "数学公式 $a_1 + b_2$ 和代码 \\texttt{a\\_b}"
+        self.assertEqual(self.converter.convert(md).strip(), expected)
+
+    def test_code_block_with_special_chars(self):
+        md = "```\n{\\textbf{code}}\n```"
+        expected = "\\begin{verbatim}\n{\\textbf{code}}\n\\end{verbatim}"
+        self.assertEqual(self.converter.convert(md).strip(), expected)
+
 
 if __name__ == "__main__":
     unittest.main()
