@@ -1,33 +1,21 @@
-# Python缓存文件
 __pycache__/
 *.py[cod]
 *$py.class
-
-# 分发/打包
+*.egg-info/
 dist/
 build/
-*.egg-info/
-
-# 虚拟环境
+*.egg
+.eggs/
+*.so
+.venv/
 venv/
 env/
-ENV/
-
-# IDE文件
-.idea/
-.vscode/
-*.swp
-*.swo
-
-# 操作系统文件
-.DS_Store
-Thumbs.db
-
-# 临时文件
-*.bak
-*.tmp
-
-# 生成的LaTeX和PDF文件
-# 注释掉以下行，如果您希望包含示例输出文件
-# *.tex
-# *.pdf
+.env
+*.log
+.tox/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.tex
+!examples/*.tex
